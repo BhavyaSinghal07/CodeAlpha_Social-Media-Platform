@@ -1,0 +1,6 @@
+opencv-python
+mediapipe==0.10.31
+scikit-learn
+tqdm
+pyttsx3
+numpy==2.2.0
